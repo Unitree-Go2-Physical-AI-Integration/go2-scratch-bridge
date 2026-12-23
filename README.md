@@ -140,3 +140,6 @@ Built by Sahas Eashan during the Robotics Engineering internship at WSO2 (now Ch
 
 Uses the TurboWarp WebSocket extension by GodSlayerAKP (`extensions.turbowarp.org/godslayerakp/ws.js`) and the stock Scratch "Dog2" sprite.
 
+## License
+
+Apache-2.0, see [LICENSE](LICENSE).
